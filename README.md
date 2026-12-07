@@ -1,3 +1,4 @@
+99,36% AI by Claude, Gehihi, MĐP
 # Personal Portfolio — Dark / Electric Blue
 
 A single-page, fully responsive personal profile site. Deep black / dark-blue
